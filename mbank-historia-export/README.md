@@ -53,6 +53,7 @@ Panel pokazuje zakres i filtry odczytane z ostatniego zapytania listy. Jeśli zm
 
 ## Uwagi
 
-- Skrypt działa tylko na stronie `https://online.mbank.pl/investment-funds/history` (i adresach z parametrami po `history`).
-- Przy nawigacji SPA z innej podstrony mBanku bez przeładowania strony może być potrzebne odświeżenie strony historii, aby skrypt się załadował.
+- Skrypt jest ładowany na stronach `https://online.mbank.pl/*`, żeby działał również przy nawigacji SPA (bez przeładowania strony). Przycisk **„eksportuj”** i panel eksportu pojawiają się tylko na stronie historii transakcji.
+- Przejście z innej podstrony mBanku do historii transakcji bez przeładowania strony nie wymaga już odświeżania — skrypt startuje wcześniej i przechwytuje zapytanie listy.
+- Po pierwszej instalacji skryptu nadal trzeba raz odświeżyć stronę, żeby Tampermonkey wstrzyknął skrypt do już otwartej karty.
 - Eksport pobiera dane z sesji użytkownika – nie wymaga podawania hasła ani loginu w skrypcie.

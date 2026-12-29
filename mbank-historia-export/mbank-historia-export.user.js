@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         mBank – eksport historii transakcji (JSON/CSV)
 // @namespace    mbank-sfi-export
-// @version      1.0.1
-// @description  Dodaje przycisk „eksportuj” obok „wyczyść filtry”. Monitoruje zapytania strony (fetch/XHR), zapamiętuje ostatni request listy z filtrami i eksportuje wszystkie transakcje do JSON oraz CSV.
-// @match        https://online.mbank.pl/investment-funds/history*
+// @version      1.0.2
+// @description  Dodaje przycisk „eksportuj” obok „wyczyść filtry”. Monitoruje zapytania strony (fetch/XHR), zapamiętuje ostatni request listy z filtrami i eksportuje wszystkie transakcje do JSON oraz CSV. Działa również przy nawigacji SPA bez przeładowania.
+// @match        https://online.mbank.pl/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
